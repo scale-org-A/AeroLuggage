@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surfaces — niveles de elevación, del más profundo al más alto */
+  --color-surface-0: #050810;
+  --color-surface-1: #0B0E14;
+  --color-surface-2: #151b2b;
+  --color-surface-3: #1a2235;
+
+  /* Canvas — fondo especial del simulador (mapa) */
+  --color-canvas: #1e1b4b;
+
+  /* Semantic — colores de semáforo y estados */
+  --color-success: #00ff88;
+  --color-warning: #ffd700;
+  --color-danger:  #ff3b30;
+  --color-info:    #3abff8;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-1 text-slate-200 overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .app-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(100, 116, 139, 0.9) rgba(15, 23, 42, 0.45);
+    scrollbar-gutter: stable;
+  }
+  .app-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  .app-scrollbar::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.38);
+    border-radius: 9999px;
+  }
+  .app-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, rgba(100, 116, 139, 0.92), rgba(71, 85, 105, 0.92));
+    border: 2px solid rgba(15, 23, 42, 0.24);
+    border-radius: 9999px;
+  }
+  .app-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, rgba(148, 163, 184, 0.96), rgba(100, 116, 139, 0.96));
+  }
+  .app-scrollbar::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .aero-map-popup .maplibregl-popup-content,
+  .aero-map-popup .mapboxgl-popup-content {
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+   .aero-map-popup .maplibregl-popup-tip,
+   .aero-map-popup .mapboxgl-popup-tip {
+      border-top-color: rgba(11, 14, 20, 0.95) !important;
+      border-bottom-color: rgba(11, 14, 20, 0.95) !important;
+    }
+}

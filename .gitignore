@@ -1,0 +1,100 @@
+# Maven / Java build
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+*.tmp
+*.temp
+
+# Maven wrapper downloads
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring.log
+logs/
+application-local.properties
+application-*.local.properties
+
+# IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.antigravity
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+# Test and coverage reports
+coverage/
+.coverage/
+jacoco.exec
+
+# Runtime / temporary files
+hs_err_pid*
+replay_pid*
+
+#Front Adrian gei
+build/
+dist/
+coverage/
+
+### react ###
+.DS_*
+.DS_Store
+
+*.log
+logs
+**/*.backup.*
+**/*.back.*
+
+node_modules
+bower_components
+
+*.sublime*
+
+psd
+thumb
+sketch
+
+#AGENTES
+.agents/
+.claude/
+
+#Base de datos
+*.db
+*.mv.db
+*.db-shm
+*.db-wal
+# Archivos personales/del curso que no deben subirse
+lab5_p2b.cpp
+sol.integrada.sem13.zip
+<<<<<<< HEAD
+
+
+Backend/documentos/Resultados
+=======
+# Documentos
+Backend/documentos/Resultados
+
+>>>>>>> CorreccionOcupaciones
